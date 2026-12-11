@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Zabin Tasmin — Empirical ML and NLP Research, Crafted into Clear Interfaces">
+  <defs>
+    <linearGradient id="canvasGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6F0" />
+      <stop offset="65%" stop-color="#F6EFE5" />
+      <stop offset="100%" stop-color="#EAE0D2" />
+    </linearGradient>
+    <radialGradient id="blushGlow" cx="0.22" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#F4E6DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="0.76" cy="0.78" r="0.55">
+      <stop offset="0%" stop-color="#D5E5F4" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ribbonOat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E7D8" />
+      <stop offset="100%" stop-color="#DFCBB2" />
+    </linearGradient>
+    <linearGradient id="ribbonCaramel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C89B7B" />
+      <stop offset="100%" stop-color="#9A6C4F" />
+    </linearGradient>
+    <linearGradient id="ribbonBlue" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#A6C4DD" />
+      <stop offset="100%" stop-color="#6F9FC5" />
+    </linearGradient>
+    <linearGradient id="ribbonEspresso" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B4A37" />
+      <stop offset="100%" stop-color="#352319" />
+    </linearGradient>
+    <linearGradient id="ruleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B57F5C" />
+      <stop offset="100%" stop-color="#70A5CF" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="22" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Cream Atelier Canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#canvasGrad)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#blushGlow)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#blueGlow)" />
+
+    <!-- Subtle Architectural Coordinate Lines -->
+    <g stroke="#7C5843" stroke-opacity="0.09" stroke-width="1" fill="none">
+      <line x1="650" y1="0" x2="650" y2="320" />
+      <line x1="740" y1="0" x2="740" y2="320" />
+      <line x1="0" y1="90" x2="880" y2="90" />
+      <line x1="0" y1="225" x2="880" y2="225" />
+      <circle cx="740" cy="90" r="46" />
+      <circle cx="740" cy="90" r="22" stroke-dasharray="3 4" />
+    </g>
+
+    <!-- Sculptural Layered Ribbons on Right (Mocha / Oat / Porcelain Blue) -->
+    <path d="M 885 -20 C 830 85, 845 215, 765 340 L 1220 340 L 1220 -20 Z" fill="url(#ribbonEspresso)" opacity="0.92" />
+    <path d="M 845 -20 C 905 90, 885 225, 815 340 L 1065 340 C 1105 215, 1110 95, 1055 -20 Z" fill="url(#ribbonBlue)" opacity="0.72" />
+    <path d="M 790 -20 C 845 95, 815 225, 735 340 L 945 340 C 995 210, 1015 85, 955 -20 Z" fill="url(#ribbonCaramel)" opacity="0.82" />
+    <path d="M 745 -20 C 795 100, 770 225, 685 340 L 825 340 C 895 215, 910 95, 855 -20 Z" fill="url(#ribbonOat)" opacity="0.9" />
+    <path d="M 745 -20 C 795 100, 770 225, 685 340" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.5" />
+    <path d="M 790 -20 C 845 95, 815 225, 735 340" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2" />
+    <path d="M 845 -20 C 905 90, 885 225, 815 340" fill="none" stroke="#E3EDF6" stroke-opacity="0.5" stroke-width="1.2" />
+
+    <!-- Soft Backdrop Readability Wash -->
+    <rect x="36" y="28" width="675" height="264" rx="18" fill="#FAF6F0" fill-opacity="0.45" />
+
+    <!-- Vertical Signature Accent Hairline -->
+    <rect x="64" y="58" width="2.4" height="204" rx="2" fill="url(#ruleGrad)" opacity="0.8" />
+
+    <!-- Eyebrow Metadata -->
+    <text x="88" y="76" fill="#7C5843" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">ZABIN TASMIN  ·  GRADUATE RESEARCH ASSISTANT @ DEEPNET LAB</text>
+
+    <!-- Main Serif Headline -->
+    <text x="88" y="132" fill="#2B1E17" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="600" letter-spacing="-0.4">Empirical ML &amp; NLP Research,</text>
+    <text x="88" y="180" fill="#7C5843" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="38" font-weight="500" letter-spacing="-0.3">Crafted into Clear Interfaces.</text>
+
+    <!-- Delicate Hand-Drawn Accent Line -->
+    <path d="M 88 193 Q 210 187 345 193" fill="none" stroke="#D9A996" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Subtitle -->
+    <text x="88" y="223" fill="#5E4B40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Transformer &amp; BanglaBERT NLP  ·  LLM Synthetic Tabular Data  ·  Flutter &amp; Web UI</text>
+
+    <!-- Editorial Credential Pills (Centered Text Safe for Cross-Platform Metrics) -->
+    <g transform="translate(88, 244)">
+      <rect x="0" y="0" width="174" height="30" rx="15" fill="#442E22" />
+      <circle cx="17" cy="15" r="3.5" fill="#70A5CF" />
+      <text x="95" y="19.5" text-anchor="middle" fill="#FAF6F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Published Researcher</text>
+
+      <rect x="186" y="0" width="114" height="30" rx="15" fill="#E3EDF6" stroke="#A7C4DD" stroke-width="1" />
+      <circle cx="203" cy="15" r="3" fill="#7C5843" />
+      <text x="249" y="19.5" text-anchor="middle" fill="#1F3040" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">B.Sc. CSE</text>
+
+      <rect x="312" y="0" width="192" height="30" rx="15" fill="#FDFBF7" fill-opacity="0.92" stroke="#DFD1C0" stroke-width="1" />
+      <text x="408" y="19.5" text-anchor="middle" fill="#5E4B40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500">zabintasmin.netlify.app ↗</text>
+    </g>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="21.5" fill="none" stroke="#DFD1C0" stroke-width="1.5" />
+  </g>
+</svg>
